@@ -10,6 +10,7 @@ https://github.com/user-attachments/assets/3aeff39a-7c53-43a9-bb47-d581dd4f862b
 🚀 <b>Features</b>
 
 🎴 On-Chain Card Game – Commit & reveal mechanism prevents manipulation.<br/>
+🛝 Google sign-in feature with ZKLogin for zero-friction login process. 
 💸 Serverless – No backend, everything runs on Sui testnet.<br/>
 🔒 Fairness by Design – Uses Sui’s randomness + commit–reveal flow to secure outcomes.<br/>
 🪙 Betting System – Players stake SUI and get rewards directly on-chain.<br/>
@@ -97,7 +98,7 @@ sui client faucet
 
 🎮 How to Play
 <br/>
-- Start game → Auto wallet generation.
+- Start game → Google sign-in or auto wallet generation.
 - Fund wallet → Request SUI from faucet.
 - Choose bet → Select bet size (0.1 / 0.25 / 0.5 / 1.0 SUI).
 - Pick a card → Select one of 8 cards.
@@ -108,6 +109,7 @@ sui client faucet
 <br/>
 - Card Images → Midjourney, quaternius.com<br/>
 - Sound Effects → Freesound<br/>
+- Utility icons → flaticons.com
 <br/>
 📬 Contact
 <br/>
