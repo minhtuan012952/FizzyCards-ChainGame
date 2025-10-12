@@ -10,7 +10,7 @@ https://github.com/user-attachments/assets/3aeff39a-7c53-43a9-bb47-d581dd4f862b
 🚀 <b>Features</b>
 
 🎴 On-Chain Card Game – Commit & reveal mechanism prevents manipulation.<br/>
-🛝 Google sign-in feature with ZKLogin for zero-friction login process. 
+🛝 Google sign-in feature with ZKLogin for zero-friction login process. <br/>
 💸 Serverless – No backend, everything runs on Sui testnet.<br/>
 🔒 Fairness by Design – Uses Sui’s randomness + commit–reveal flow to secure outcomes.<br/>
 🪙 Betting System – Players stake SUI and get rewards directly on-chain.<br/>
