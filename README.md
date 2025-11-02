@@ -1,11 +1,10 @@
-🧃 sodaclub.fun
+🧃 FizzyCards-ChainGame
 
-sodaclub.fun is a fully serverless, blockchain-powered card game built on Sui.
+FizzyCards-ChainGame is a fully serverless, blockchain-powered card game built on Sui.
 All game logic (bets, randomness, payouts) is handled on-chain with Move smart contracts, and the Unity frontend communicates directly with the blockchain.
 
 You can play in testnet : https://sodaclub.vercel.app
 
-https://github.com/user-attachments/assets/3aeff39a-7c53-43a9-bb47-d581dd4f862b
 
 🚀 <b>Features</b>
 
@@ -113,4 +112,4 @@ sui client faucet
 <br/>
 📬 Contact
 <br/>
-- For questions, collaborations, or suggestions: https://t.me/astrovaganza
+
